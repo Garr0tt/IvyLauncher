@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "title": "Welcome to IvyLauncher news",
+      "date": "2026-12-13",
+      "text": "News posted here shows up on the launcher's Home page. Edit this file on GitHub to post something new.",
+      "image": "",
+      "link": ""
+    }
+  ]
+}
